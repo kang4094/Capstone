@@ -1,7 +1,7 @@
 CMakeFiles/simplessd-standalone.dir/lib/drampower/src/Parametrisable.cc.o: \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parametrisable.cc \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parametrisable.cc \
  /usr/include/stdc-predef.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parametrisable.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parametrisable.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -123,7 +123,7 @@ CMakeFiles/simplessd-standalone.dir/lib/drampower/src/Parametrisable.cc.o: \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parameter.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parameter.h \
  /usr/include/c++/13/ostream /usr/include/c++/13/ios \
  /usr/include/c++/13/exception /usr/include/c++/13/bits/exception_ptr.h \
  /usr/include/c++/13/bits/cxxabi_init_exception.h \

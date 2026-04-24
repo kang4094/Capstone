@@ -1,7 +1,7 @@
 CMakeFiles/simplessd-standalone.dir/lib/drampower/src/Parameter.cc.o: \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parameter.cc \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parameter.cc \
  /usr/include/stdc-predef.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parameter.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parameter.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -161,7 +161,7 @@ CMakeFiles/simplessd-standalone.dir/lib/drampower/src/Parameter.cc.o: \
  /usr/include/libintl.h /usr/include/c++/13/bits/codecvt.h \
  /usr/include/c++/13/bits/locale_facets_nonio.tcc \
  /usr/include/c++/13/bits/locale_conv.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Utils.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Utils.h \
  /usr/include/c++/13/sstream /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc \
  /usr/include/c++/13/bits/sstream.tcc

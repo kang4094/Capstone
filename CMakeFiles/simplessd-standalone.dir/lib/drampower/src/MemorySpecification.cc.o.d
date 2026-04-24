@@ -1,7 +1,7 @@
 CMakeFiles/simplessd-standalone.dir/lib/drampower/src/MemorySpecification.cc.o: \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/MemorySpecification.cc \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/MemorySpecification.cc \
  /usr/include/stdc-predef.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/MemorySpecification.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/MemorySpecification.h \
  /usr/include/c++/13/cassert \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -121,16 +121,16 @@ CMakeFiles/simplessd-standalone.dir/lib/drampower/src/MemorySpecification.cc.o: 
  /usr/include/c++/13/bits/functional_hash.h \
  /usr/include/c++/13/bits/hash_bytes.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/MemArchitectureSpec.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/MemArchitectureSpec.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parametrisable.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parametrisable.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/Parameter.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/Parameter.h \
  /usr/include/c++/13/ostream /usr/include/c++/13/ios \
  /usr/include/c++/13/exception /usr/include/c++/13/bits/exception_ptr.h \
  /usr/include/c++/13/bits/cxxabi_init_exception.h \
@@ -166,5 +166,5 @@ CMakeFiles/simplessd-standalone.dir/lib/drampower/src/MemorySpecification.cc.o: 
  /usr/include/c++/13/bits/locale_facets.tcc \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/MemTimingSpec.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/lib/drampower/src/MemPowerSpec.h
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/MemTimingSpec.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/lib/drampower/src/MemPowerSpec.h

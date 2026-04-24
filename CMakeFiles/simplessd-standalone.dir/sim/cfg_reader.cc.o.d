@@ -1,7 +1,7 @@
 CMakeFiles/simplessd-standalone.dir/sim/cfg_reader.cc.o: \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/sim/cfg_reader.cc \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/sim/cfg_reader.cc \
  /usr/include/stdc-predef.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/sim/cfg_reader.hh \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/sim/cfg_reader.hh \
  /usr/include/c++/13/cinttypes /usr/include/c++/13/cstdint \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -123,12 +123,12 @@ CMakeFiles/simplessd-standalone.dir/sim/cfg_reader.cc.o: \
  /usr/include/c++/13/bits/functional_hash.h \
  /usr/include/c++/13/bits/hash_bytes.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/igl/request/request_config.hh \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/simplessd/sim/base_config.hh \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/igl/request/request_config.hh \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/simplessd/sim/base_config.hh \
  /usr/include/c++/13/cstring /usr/include/string.h /usr/include/strings.h \
  /usr/include/x86_64-linux-gnu/bits/strings_fortified.h \
  /usr/include/x86_64-linux-gnu/bits/string_fortified.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/igl/trace/trace_config.hh \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/sim/global_config.hh \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/simplessd/lib/inih/ini.h \
- /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_VANILLA/simplessd-standalone/simplessd/sim/trace.hh
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/igl/trace/trace_config.hh \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/sim/global_config.hh \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/simplessd/lib/inih/ini.h \
+ /home/rkdgudrn/CapstoneDesign/Simulator/SimpleSSD_Standalone_GitTest/simplessd-standalone/simplessd/sim/trace.hh

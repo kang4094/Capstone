@@ -107,10 +107,6 @@ const std::string logName[LOG_NUM] = {
     "FTL::PageMapping",   //!< LOG_FTL_PAGE_MAPPING
     "PAL",                //!< LOG_PAL
     "PAL::PALOLD",        //!< LOG_PAL_OLD
-
-    // CUSTOM START
-    "FTL::MyBlockMapping" //!< LOG_FTL_MY_BLOCK_MAPPING
-    // CUSTOM END
 };
 
 void debugprint(LOG_ID id, const char *format, ...) {
